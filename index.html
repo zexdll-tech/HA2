@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -7,48 +8,562 @@
 <title>한수용 | Personal Portfolio</title>
 <style>
 :root{--navy:#142e4b;--blue:#24649b;--muted:#526a80;--line:#d7e5ef;--white:#fff;--bg:#f3f8fc}
-*{box-sizing:border-box}html{scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--navy);font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.75;overflow-wrap:break-word}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}button,a{ -webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #428dcc;outline-offset:4px}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}header{position:sticky;top:0;z-index:10;background:#f7fbfdf5;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;letter-spacing:.08em;display:flex;align-items:center;gap:12px}.mark{display:grid;place-items:center;width:40px;height:40px;border:1px solid #a9c7df;border-radius:12px;background:white;color:var(--blue);font-size:14px}.navlinks{display:flex;gap:26px;align-items:center;font-size:14px;font-weight:700}.navlinks a:hover{color:var(--blue)}.menu-toggle{display:none}.hero{padding:90px 0 64px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:42px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.22em;color:var(--blue);text-transform:uppercase}.hero h1{font-size:clamp(48px,6vw,84px);letter-spacing:-.065em;line-height:1.12;margin:17px 0 24px}.hero h1 span{display:block;color:var(--blue);font-size:.43em;letter-spacing:-.035em;margin-top:14px}.lead{font-size:17px;color:var(--muted);max-width:550px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:9px;border:1px solid #b8cee0;background:white;color:var(--navy);font-weight:750;font-size:14px}.btn.primary{background:var(--navy);color:white;border-color:var(--navy)}.btn:hover{box-shadow:0 4px 15px #173b5920}.scene-frame{min-width:0;overflow:hidden;border:1px solid #c8deef;border-radius:24px;background:linear-gradient(145deg,#eaf5ff,#f9fcff);padding:30px 20px 18px;box-shadow:0 24px 55px #234b7210}.scene-motion{padding:12px 12px 26px;transform-origin:center;pointer-events:none}.scene-motion svg{width:100%;height:auto;display:block}.scene-caption{border-top:1px solid var(--line);padding:13px 5px 0;color:var(--muted);font-size:12px}.scene-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:12px}.scene-controls button{padding:6px 12px;font-size:12px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px #173b5908}.metric{padding:24px 28px}.metric+.metric{border-left:1px solid var(--line)}.metric small{color:var(--muted);font-size:12px}.metric strong{display:block;font-size:clamp(24px,4vw,36px);line-height:1.3;letter-spacing:-.04em}.section{padding:72px 0 0}.section h2{font-size:32px;letter-spacing:-.045em;margin:5px 0 22px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 8px 24px #173b5907}.card h3{margin:5px 0 10px;font-size:21px;letter-spacing:-.03em}.card p{margin:0;color:var(--muted)}.tag{display:inline-block;font-size:11px;color:var(--blue);background:#eaf4fc;border-radius:5px;padding:3px 9px;font-weight:750}details{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}summary{cursor:pointer;color:var(--blue);font-weight:750;font-size:14px}details p{padding-top:10px;font-size:14px}.facts{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}.facts div{border-bottom:1px solid var(--line);padding-bottom:10px}.facts dt{font-size:12px;color:var(--muted)}.facts dd{margin:0;font-weight:700}.contact{margin:72px 0 40px;padding:40px;border-radius:20px;background:var(--navy);color:white;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.contact h2{margin:4px 0;font-size:30px}.contact p{margin:8px 0;color:#d5e6f4}.contact .eyebrow{color:#9ecdf1}footer{border-top:1px solid var(--line);padding:24px 0 34px;font-size:12px;color:var(--muted)}
-@media(max-width:760px){.wrap{width:calc(100% - 36px)}.nav{min-height:64px}.menu-toggle{display:inline-flex;padding:7px 12px}.navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:#f7fbfd;border-bottom:1px solid var(--line);padding:16px 24px;flex-direction:column;align-items:stretch;gap:12px}.navlinks.open{display:flex}.navlinks a{padding:8px}.hero{grid-template-columns:1fr;gap:28px;padding:48px 0 30px}.hero h1{font-size:58px}.lead{font-size:15px}.scene-frame{padding:20px 12px 14px}.metric{padding:16px 12px}.metric strong{font-size:25px}.metric small{font-size:11px}.section{padding-top:48px}.section h2{font-size:28px}.cards{grid-template-columns:1fr}.card{padding:22px}.contact{margin-top:48px;padding:26px}.contact .btn{max-width:100%;overflow-wrap:anywhere}.brand{font-size:13px}}@media(max-width:350px){.metric strong{font-size:21px}.metric{padding:12px 8px}.facts{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.scene-motion{transform:none!important}}
+*{box-sizing:border-box}
+html{scroll-padding-top:100px}
+body{margin:0;background:var(--bg);color:var(--navy);font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.75;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+button,a{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #428dcc;outline-offset:4px}
+.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#f7fbfdf5;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:850;letter-spacing:.08em;display:flex;align-items:center;gap:12px}
+.mark{display:grid;place-items:center;width:40px;height:40px;border:1px solid #a9c7df;border-radius:12px;background:white;color:var(--blue);font-size:14px}
+.navlinks{display:flex;gap:26px;align-items:center;font-size:14px;font-weight:700}
+.navlinks a:hover{color:var(--blue)}
+.menu-toggle{display:none}
+.hero{padding:90px 0 64px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:42px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.22em;color:var(--blue);text-transform:uppercase}
+.hero h1{font-size:clamp(48px,6vw,84px);letter-spacing:-.065em;line-height:1.12;margin:17px 0 24px}
+.hero h1 span{display:block;color:var(--blue);font-size:.43em;letter-spacing:-.035em;margin-top:14px}
+.lead{font-size:17px;color:var(--muted);max-width:550px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:9px;border:1px solid #b8cee0;background:white;color:var(--navy);font-weight:750;font-size:14px}
+.btn.primary{background:var(--navy);color:white;border-color:var(--navy)}
+.btn:hover{box-shadow:0 4px 15px #173b5920}
+.scene-frame{min-width:0;overflow:hidden;border:1px solid #c8deef;border-radius:24px;background:linear-gradient(145deg,#eaf5ff,#f9fcff);padding:30px 20px 18px;box-shadow:0 24px 55px #234b7210}
+.scene-motion{padding:12px 12px 26px;transform-origin:center;pointer-events:none}
+.scene-motion svg{width:100%;height:auto;display:block}
+.scene-caption{border-top:1px solid var(--line);padding:13px 5px 0;color:var(--muted);font-size:12px}
+.scene-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:12px}
+.scene-controls button{padding:6px 12px;font-size:12px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px #173b5908}
+.metric{padding:24px 28px}
+.metric+.metric{border-left:1px solid var(--line)}
+.metric small{color:var(--muted);font-size:12px}
+.metric strong{display:block;font-size:clamp(24px,4vw,36px);line-height:1.3;letter-spacing:-.04em}
+.section{padding:72px 0 0}
+.section h2{font-size:32px;letter-spacing:-.045em;margin:5px 0 22px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 8px 24px #173b5907}
+.card h3{margin:5px 0 10px;font-size:21px;letter-spacing:-.03em}
+.card p{margin:0;color:var(--muted)}
+.tag{display:inline-block;font-size:11px;color:var(--blue);background:#eaf4fc;border-radius:5px;padding:3px 9px;font-weight:750}
+details{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;color:var(--blue);font-weight:750;font-size:14px}
+details p{padding-top:10px;font-size:14px}
+.facts{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.facts div{border-bottom:1px solid var(--line);padding-bottom:10px}
+.facts dt{font-size:12px;color:var(--muted)}
+.facts dd{margin:0;font-weight:700}
+.contact{margin:72px 0 40px;padding:40px;border-radius:20px;background:var(--navy);color:white;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.contact h2{margin:4px 0;font-size:30px}
+.contact p{margin:8px 0;color:#d5e6f4}
+.contact .eyebrow{color:#9ecdf1}
+footer{border-top:1px solid var(--line);padding:24px 0 34px;font-size:12px;color:var(--muted)}
 
-.life-banner{position:relative;overflow:hidden;background:linear-gradient(120deg,#142e4b,#245c88 72%,#397eaa);color:white;padding:38px;border-radius:22px;margin-bottom:18px}.life-banner:after{content:"";position:absolute;width:270px;height:270px;border:1px solid #ffffff25;border-radius:50%;right:-70px;top:-110px;box-shadow:0 0 0 30px #ffffff0b,0 0 0 65px #ffffff08;pointer-events:none}.life-banner .eyebrow{color:#b8dfff}.life-banner h3{font-size:clamp(26px,4vw,39px);letter-spacing:-.05em;margin:9px 0}.life-banner p{max-width:720px;color:#e4f2ff;margin:0}.life-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:23px}.life-chips span{font-size:11px;letter-spacing:.09em;border:1px solid #ffffff45;border-radius:30px;padding:5px 12px}.life-card{position:relative;overflow:hidden}.life-icon{width:56px;height:56px;background:linear-gradient(145deg,#e2f1ff,#f5faff);color:#286b9f;border:1px solid #d5e6f4;border-radius:15px;display:grid;place-items:center;margin-bottom:19px}.life-icon svg{width:34px;height:34px}.life-card h3{margin-top:12px}.life-card.webtoon{background:linear-gradient(145deg,#fff,#eaf5ff);border-color:#a9cee9}.life-quote{margin-top:18px;color:#24649b;font-weight:750;font-size:15px;border-left:3px solid #77acd4;padding-left:12px}.taste-panel{margin-top:18px;background:#fff;border:1px solid #c8ddeb;border-radius:20px;padding:30px}.taste-panel h3{font-size:27px;letter-spacing:-.04em;margin:5px 0}.taste-panel p{color:var(--muted);margin:0}.taste-names{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:24px 0}.taste-names div{background:linear-gradient(145deg,#edf6ff,#fff);border:1px solid #d7e5ef;border-radius:12px;padding:17px 12px}.taste-names small{display:block;color:var(--blue);font-size:11px;letter-spacing:.12em}.taste-names strong{display:block;font-size:18px;margin-top:5px}@media(max-width:760px){.life-banner{padding:25px}.taste-panel{padding:22px}.taste-names{grid-template-columns:repeat(2,minmax(0,1fr))}.taste-names div{padding:14px}}
+@media(max-width:760px){
+.wrap{width:calc(100% - 36px)}
+.nav{min-height:64px}
+.menu-toggle{display:inline-flex;padding:7px 12px}
+.navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:#f7fbfd;border-bottom:1px solid var(--line);padding:16px 24px;flex-direction:column;align-items:stretch;gap:12px}
+.navlinks.open{display:flex}
+.navlinks a{padding:8px}
+.hero{grid-template-columns:1fr;gap:28px;padding:48px 0 30px}
+.hero h1{font-size:58px}
+.lead{font-size:15px}
+.scene-frame{padding:20px 12px 14px}
+.metric{padding:16px 12px}
+.metric strong{font-size:25px}
+.metric small{font-size:11px}
+.section{padding-top:48px}
+.section h2{font-size:28px}
+.cards{grid-template-columns:1fr}
+.card{padding:22px}
+.contact{margin-top:48px;padding:26px}
+.contact .btn{max-width:100%;overflow-wrap:anywhere}
+.brand{font-size:13px}
+}
+@media(max-width:350px){
+.metric strong{font-size:21px}
+.metric{padding:12px 8px}
+.facts{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+.scene-motion{transform:none!important}
+}
+
+.life-banner{position:relative;overflow:hidden;background:linear-gradient(120deg,#142e4b,#245c88 72%,#397eaa);color:white;padding:38px;border-radius:22px;margin-bottom:18px}
+.life-banner:after{content:"";position:absolute;width:270px;height:270px;border:1px solid #ffffff25;border-radius:50%;right:-70px;top:-110px;box-shadow:0 0 0 30px #ffffff0b,0 0 0 65px #ffffff08;pointer-events:none}
+.life-banner .eyebrow{color:#b8dfff}
+.life-banner h3{font-size:clamp(26px,4vw,39px);letter-spacing:-.05em;margin:9px 0}
+.life-banner p{max-width:720px;color:#e4f2ff;margin:0}
+.life-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:23px}
+.life-chips span{font-size:11px;letter-spacing:.09em;border:1px solid #ffffff45;border-radius:30px;padding:5px 12px}
+.life-card{position:relative;overflow:hidden}
+.life-icon{width:56px;height:56px;background:linear-gradient(145deg,#e2f1ff,#f5faff);color:#286b9f;border:1px solid #d5e6f4;border-radius:15px;display:grid;place-items:center;margin-bottom:19px}
+.life-icon svg{width:34px;height:34px}
+.life-card h3{margin-top:12px}
+.life-card.webtoon{background:linear-gradient(145deg,#fff,#eaf5ff);border-color:#a9cee9}
+.life-quote{margin-top:18px;color:#24649b;font-weight:750;font-size:15px;border-left:3px solid #77acd4;padding-left:12px}
+.taste-panel{margin-top:18px;background:#fff;border:1px solid #c8ddeb;border-radius:20px;padding:30px}
+.taste-panel h3{font-size:27px;letter-spacing:-.04em;margin:5px 0}
+.taste-panel p{color:var(--muted);margin:0}
+.taste-names{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:24px 0}
+.taste-names div{background:linear-gradient(145deg,#edf6ff,#fff);border:1px solid #d7e5ef;border-radius:12px;padding:17px 12px}
+.taste-names small{display:block;color:var(--blue);font-size:11px;letter-spacing:.12em}
+.taste-names strong{display:block;font-size:18px;margin-top:5px}
+@media(max-width:760px){
+.life-banner{padding:25px}
+.taste-panel{padding:22px}
+.taste-names{grid-template-columns:repeat(2,minmax(0,1fr))}
+.taste-names div{padding:14px}
+}
+
+/* 600px 이하: 모든 카드 목록을 한 열로 고정 */
+@media(max-width:600px){
+.cards,.life-grid,.taste-names{
+grid-template-columns:minmax(0,1fr)
+}
+.cards > *,.taste-names > *{
+min-width:0
+}
+}
 </style>
 </head>
+
 <body>
-<header><nav class="wrap nav" aria-label="주 메뉴"><a class="brand" href="#home"><span class="mark">HS</span> HAN SUYONG</a><button class="btn menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">메뉴</button><div class="navlinks" id="navLinks"><a href="#home">소개</a><a href="#education">학업</a><a href="#career">진로</a><a href="#personal">일상</a><a href="#contact">연락</a></div></nav></header>
+<header>
+<nav class="wrap nav" aria-label="주 메뉴">
+<a class="brand" href="#home">
+<span class="mark">HS</span> HAN SUYONG
+</a>
+<button class="btn menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">메뉴</button>
+<div class="navlinks" id="navLinks">
+<a href="#home">소개</a>
+<a href="#education">학업</a>
+<a href="#career">진로</a>
+<a href="#personal">일상</a>
+<a href="#contact">연락</a>
+</div>
+</nav>
+</header>
+
 <main class="wrap">
-<section class="hero" id="home"><div><div class="eyebrow">Personal portfolio / 2026</div><h1>한수용<span>기본에 충실하게, 더 넓은 미래로.</span></h1><p class="lead">가톨릭대학교 경영학과 3학년 2학기에 재학 중이며, 회계학을 복수전공하고 있습니다. 경영과 회계의 지식을 바탕으로 공기업과 금융권에서의 미래를 준비하고 있습니다.</p><div class="actions"><a class="btn primary" href="#education">프로필 자세히 보기 →</a><a class="btn" href="#contact">연락하기</a></div></div>
-<figure class="scene-frame" style="margin:0"><div class="scene-motion" id="sceneMotion"><svg viewBox="0 0 460 350" role="img" aria-labelledby="sceneTitle sceneDesc" xmlns="http://www.w3.org/2000/svg"><title id="sceneTitle">미래를 준비하는 푸른 작업실</title><desc id="sceneDesc">책, 노트북, 성장 그래프, 균형 잡힌 저울을 배치한 추상적인 작업 공간</desc><defs><linearGradient id="wall" x2="1" y2="1"><stop stop-color="#d7eaff"/><stop offset="1" stop-color="#f5fbff"/></linearGradient><linearGradient id="desk" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#c6dff2"/></linearGradient></defs><circle cx="232" cy="154" r="145" fill="url(#wall)"/><path d="M52 290H410" stroke="#a5c4dd" stroke-dasharray="4 7"/><rect x="80" y="45" width="130" height="103" rx="10" fill="white" stroke="#a9c9e2"/><path d="M94 124H196M94 104H196M94 84H196" stroke="#e0edf7"/><path d="M98 118L121 100 140 108 160 78 188 65" stroke="#317ab1" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="188" cy="65" r="5" fill="#317ab1"/><rect x="265" y="48" width="115" height="100" rx="10" fill="#f9fcff" stroke="#a9c9e2"/><path d="M322 68V126M295 126H349M285 84H359M298 84L284 111H312ZM346 84L332 111H360Z" fill="none" stroke="#477da7" stroke-width="2.5" stroke-linejoin="round"/><path d="M54 240H407L386 265H73Z" fill="url(#desk)" stroke="#9ebed8"/><path d="M83 265V313M378 265V313" stroke="#7499b9" stroke-width="7" stroke-linecap="round"/><rect x="153" y="145" width="158" height="92" rx="8" fill="#244968"/><rect x="161" y="153" width="142" height="76" rx="4" fill="#edf7ff"/><path d="M175 171H232M175 181H215" stroke="#82adce" stroke-width="3" stroke-linecap="round"/><rect x="176" y="201" width="13" height="18" rx="2" fill="#b2d4ec"/><rect x="197" y="192" width="13" height="27" rx="2" fill="#75b0db"/><rect x="218" y="181" width="13" height="38" rx="2" fill="#317ab1"/><circle cx="268" cy="192" r="21" fill="none" stroke="#b9d9ed" stroke-width="8"/><path d="M268 171A21 21 0 0 1 289 192" stroke="#317ab1" stroke-width="8" fill="none"/><path d="M143 237H321L335 244H129Z" fill="#91b5d2"/><rect x="75" y="224" width="65" height="14" rx="3" fill="#6b9ec5"/><rect x="81" y="210" width="57" height="12" rx="3" fill="#fff" stroke="#9ebed8"/><rect x="72" y="197" width="60" height="12" rx="3" fill="#305e84"/><path d="M350 211L356 238H380L386 211Z" fill="#c4dff2" stroke="#80a8c8"/><path d="M368 212Q343 182 350 172Q369 181 368 212M369 212Q390 175 397 184Q397 201 369 212M368 210Q365 171 376 166Q387 184 368 210" fill="#77aebc" stroke="#477f94"/><path d="M44 157H61M52 149V165M399 93H413M406 86V100" stroke="#91b8d8" stroke-width="2" stroke-linecap="round"/></svg></div><figcaption class="scene-caption">푸른 작업실 — 책은 배움, 저울은 회계와 균형, 성장 그래프는 꾸준한 발전을 상징합니다.<div class="scene-controls"><span id="motionStatus" aria-live="polite">모션 사용 중</span><button class="btn" id="motionToggle" aria-pressed="false">움직임 멈춤</button></div></figcaption></figure></section>
-<div class="metrics" aria-label="핵심 학업 정보"><div class="metric"><small>전체 학점 · GPA</small><strong>3.60</strong></div><div class="metric"><small>전공 학점 · Major</small><strong>3.88</strong></div><div class="metric"><small>현재 학년</small><strong>3학년</strong><small>2학기 재학</small></div></div>
-<section class="section" id="education"><div class="eyebrow">01 / Education</div><h2>학업과 전공</h2><div class="cards"><article class="card"><span class="tag">주전공</span><h3>가톨릭대학교 경영학과</h3><p>조직과 기업의 의사결정을 이해하며 경영학의 기반을 쌓고 있습니다.</p><details><summary>상세보기</summary><p>현재 3학년 2학기 재학 중이며 전체 학점은 3.6, 전공 학점은 3.88입니다.</p></details></article><article class="card"><span class="tag">복수전공</span><h3>회계학과</h3><p>경영학과 함께 회계학을 공부하며 재무적 관점을 넓혀가고 있습니다.</p><details><summary>상세보기</summary><p>회계 지식을 경영 의사결정과 연결하는 역량을 발전시키고자 합니다.</p></details></article></div></section>
-<section class="section" id="career"><div class="eyebrow">02 / Career direction</div><h2>앞으로의 방향</h2><div class="cards"><article class="card"><span class="tag">희망 진로 01</span><h3>공기업</h3><p>공공성과 책임을 바탕으로 사회에 기여하는 진로에 관심이 있습니다.</p><details><summary>상세보기</summary><p>경영·회계 지식을 활용할 수 있는 사무, 재무, 회계 관련 직무를 탐색하고자 합니다.</p></details></article><article class="card"><span class="tag">희망 진로 02</span><h3>금융권</h3><p>재무 정보와 금융에 대한 이해를 토대로 전문성을 키워가고자 합니다.</p><details><summary>상세보기</summary><p>금융기관의 다양한 직무와 요구 역량을 살펴보며 진로를 구체화할 계획입니다.</p></details></article><article class="card"><span class="tag">향후 일정</span><h3>사회복무요원 복무 예정</h3><p>향후 사회복무요원으로 복무할 예정입니다.</p><details><summary>상세보기</summary><p>구체적인 복무 일정은 아직 기재하지 않았습니다.</p></details></article></div></section>
-<section class="section" id="personal"><div class="eyebrow">03 / Beyond academics</div><h2>일상 속의 한수용</h2>
-<div class="life-banner"><div class="eyebrow">OFF THE CLOCK / MY LIFESTYLE</div><h3>좋아하는 것에는 진심으로.</h3><p>공부할 때는 진지하게, 좋아하는 것을 즐길 때는 누구보다 열정적으로. 운동으로 에너지를 채우고, 책과 웹툰 속 이야기로 일상을 풍성하게 만들며, 좋아하는 연예인들을 응원하는 것도 빼놓을 수 없는 즐거움입니다.</p><div class="life-chips"><span>FITNESS</span><span>BOOKS</span><span>WEBTOON</span><span>K-POP & CELEBRITIES</span></div></div>
+
+<section class="hero" id="home">
+<div>
+<div class="eyebrow">Personal portfolio / 2026</div>
+<h1>한수용<span>기본에 충실하게, 더 넓은 미래로.</span></h1>
+<p class="lead">
+가톨릭대학교 경영학과 3학년 2학기에 재학 중이며, 회계학을 복수전공하고 있습니다. 경영과 회계의 지식을 바탕으로 공기업과 금융권에서의 미래를 준비하고 있습니다.
+</p>
+<div class="actions">
+<a class="btn primary" href="#education">프로필 자세히 보기 →</a>
+<a class="btn" href="#contact">연락하기</a>
+</div>
+</div>
+
+<figure class="scene-frame" style="margin:0">
+<div class="scene-motion" id="sceneMotion">
+<svg viewBox="0 0 460 350" role="img" aria-labelledby="sceneTitle sceneDesc" xmlns="http://www.w3.org/2000/svg">
+
+<title id="sceneTitle">미래를 준비하는 푸른 작업실</title>
+<desc id="sceneDesc">책, 노트북, 성장 그래프, 균형 잡힌 저울을 배치한 추상적인 작업 공간</desc>
+
+<defs>
+<linearGradient id="wall" x2="1" y2="1">
+<stop stop-color="#d7eaff"/>
+<stop offset="1" stop-color="#f5fbff"/>
+</linearGradient>
+<linearGradient id="desk" x2="0" y2="1">
+<stop stop-color="#ffffff"/>
+<stop offset="1" stop-color="#c6dff2"/>
+</linearGradient>
+</defs>
+
+<circle cx="232" cy="154" r="145" fill="url(#wall)"/>
+<path d="M52 290H410" stroke="#a5c4dd" stroke-dasharray="4 7"/>
+<rect x="80" y="45" width="130" height="103" rx="10" fill="white" stroke="#a9c9e2"/>
+<path d="M94 124H196M94 104H196M94 84H196" stroke="#e0edf7"/>
+<path d="M98 118L121 100 140 108 160 78 188 65" stroke="#317ab1" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="188" cy="65" r="5" fill="#317ab1"/>
+<rect x="265" y="48" width="115" height="100" rx="10" fill="#f9fcff" stroke="#a9c9e2"/>
+<path d="M322 68V126M295 126H349M285 84H359M298 84L284 111H312ZM346 84L332 111H360Z" fill="none" stroke="#477da7" stroke-width="2.5"/>
+<path d="M58 244H403L388 265H73Z" fill="url(#desk)" stroke="#9ebed8"/>
+<path d="M83 265V313M378 265V313" stroke="#7499b9" stroke-width="7" stroke-linecap="round"/>
+<rect x="153" y="145" width="158" height="92" rx="8" fill="#244968"/>
+<rect x="161" y="153" width="142" height="76" rx="4" fill="#edf7ff"/>
+<path d="M175 171H232M175 181H215" stroke="#82adce" stroke-width="3" stroke-linecap="round"/>
+<rect x="176" y="201" width="13" height="18" rx="2" fill="#b2d4ec"/>
+<rect x="197" y="192" width="13" height="27" rx="2" fill="#75b0db"/>
+<rect x="218" y="181" width="13" height="38" rx="2" fill="#317ab1"/>
+<circle cx="268" cy="192" r="21" fill="none" stroke="#b9d9ed" stroke-width="8"/>
+<path d="M268 171A21 21 0 0 1 289 192" stroke="#317ab1" stroke-width="8" fill="none"/>
+<path d="M143 237H321L335 244H129Z" fill="#91b5d2"/>
+<rect x="75" y="224" width="65" height="14" rx="3" fill="#6b9ec5"/>
+<rect x="81" y="210" width="57" height="12" rx="3" fill="#fff" stroke="#9ebed8"/>
+<rect x="72" y="197" width="60" height="12" rx="3" fill="#305e84"/>
+<path d="M350 211L356 238H380L386 211Z" fill="#c4dff2" stroke="#80a8c8"/>
+<path d="M368 212Q343 182 350 172Q369 181 368 212M369 212Q390 175 397 184Q397 201 369 212M368 210Q365 171 376 166Q387 184 368 210" fill="#77aebc" stroke="#477f94"/>
+<path d="M44 157H61M52 149V165M399 93H413M406 86V100" stroke="#91b8d8" stroke-width="2" stroke-linecap="round"/>
+</svg>
+</div>
+
+<figcaption class="scene-caption">
+푸른 작업실 — 책은 배움, 저울은 회계와 균형, 성장 그래프는 꾸준한 발전을 상징합니다.
+<div class="scene-controls">
+<span id="motionStatus" aria-live="polite">모션 사용 중</span>
+<button class="btn" id="motionToggle" aria-pressed="false">움직임 멈춤</button>
+</div>
+</figcaption>
+</figure>
+</section>
+
+<div class="metrics" aria-label="핵심 학업 정보">
+<div class="metric">
+<small>전체 학점 · GPA</small>
+<strong>3.60</strong>
+</div>
+<div class="metric">
+<small>전공 학점 · Major</small>
+<strong>3.88</strong>
+</div>
+<div class="metric">
+<small>현재 학년</small>
+<strong>3학년</strong>
+<small>2학기 재학</small>
+</div>
+</div>
+
+<section class="section" id="education">
+<div class="eyebrow">01 / Education</div>
+<h2>학업과 전공</h2>
+
+<div class="cards">
+<article class="card">
+<span class="tag">주전공</span>
+<h3>가톨릭대학교 경영학과</h3>
+<p>조직과 기업의 의사결정을 이해하며 경영학의 기반을 쌓고 있습니다.</p>
+<details>
+<summary>상세보기</summary>
+<p>현재 3학년 2학기 재학 중이며 전체 학점은 3.6, 전공 학점은 3.88입니다.</p>
+</details>
+</article>
+
+<article class="card">
+<span class="tag">복수전공</span>
+<h3>회계학과</h3>
+<p>경영학과 함께 회계학을 공부하며 재무적 관점을 넓혀가고 있습니다.</p>
+<details>
+<summary>상세보기</summary>
+<p>회계 지식을 경영 의사결정과 연결하는 역량을 발전시키고자 합니다.</p>
+</details>
+</article>
+</div>
+</section>
+
+<section class="section" id="career">
+<div class="eyebrow">02 / Career direction</div>
+<h2>앞으로의 방향</h2>
+
+<div class="cards">
+<article class="card">
+<span class="tag">희망 진로 01</span>
+<h3>공기업</h3>
+<p>공공성과 책임을 바탕으로 사회에 기여하는 진로에 관심이 있습니다.</p>
+<details>
+<summary>상세보기</summary>
+<p>경영·회계 지식을 활용할 수 있는 사무, 재무, 회계 관련 직무를 탐색하고자 합니다.</p>
+</details>
+</article>
+
+<article class="card">
+<span class="tag">희망 진로 02</span>
+<h3>금융권</h3>
+<p>재무 정보와 금융에 대한 이해를 토대로 전문성을 키워가고자 합니다.</p>
+<details>
+<summary>상세보기</summary>
+<p>금융기관의 다양한 직무와 요구 역량을 살펴보며 진로를 구체화할 계획입니다.</p>
+</details>
+</article>
+
+<article class="card">
+<span class="tag">향후 일정</span>
+<h3>사회복무요원 복무 예정</h3>
+<p>향후 사회복무요원으로 복무할 예정입니다.</p>
+<details>
+<summary>상세보기</summary>
+<p>구체적인 복무 일정은 아직 기재하지 않았습니다.</p>
+</details>
+</article>
+</div>
+</section>
+
+<section class="section" id="personal">
+<div class="eyebrow">03 / Beyond academics</div>
+<h2>일상 속의 한수용</h2>
+
+<div class="life-banner">
+<div class="eyebrow">OFF THE CLOCK / MY LIFESTYLE</div>
+<h3>좋아하는 것에는 진심으로.</h3>
+<p>공부할 때는 진지하게, 좋아하는 것을 즐길 때는 누구보다 열정적으로. 운동으로 에너지를 채우고, 책과 웹툰 속 이야기로 일상을 풍성하게 만들며, 좋아하는 연예인들을 응원하는 것도 빼놓을 수 없는 즐거움입니다.</p>
+<div class="life-chips">
+<span>FITNESS</span>
+<span>BOOKS</span>
+<span>WEBTOON</span>
+<span>K-POP & CELEBRITIES</span>
+</div>
+</div>
+
 <div class="cards life-grid">
-<article class="card life-card"><div class="life-icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M15 24h18M9 15v18m6-21v24m18-24v24m6-21v18M5 20v8m38-8v8"/></svg></div><span class="tag">01 / FITNESS</span><h3>헬스, 나를 단련하는 시간</h3><p>운동하는 즐거움을 좋아합니다. 키 180cm, 몸무게 71kg. 열심히 운동해도 살이 잘 붙지 않는 것이 요즘의 현실적인 고민입니다. 조금 더 건강하고 탄탄한 몸을 만들고 싶습니다.</p><details><summary>개인 프로필 상세보기</summary><dl class="facts"><div><dt>키</dt><dd>180cm</dd></div><div><dt>몸무게</dt><dd>71kg</dd></div><div><dt>취미</dt><dd>헬스</dd></div><div><dt>관심 목표</dt><dd>체중 증가</dd></div></dl></details></article>
-<article class="card life-card"><div class="life-icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M24 12Q14 5 5 10v27q10-5 19 2 9-7 19-2V10q-9-5-19 2v27M10 17l9 2m-9 6 9 2m10-8 9-2m-9 10 9-2"/></svg></div><span class="tag">02 / READING</span><h3>책 한 권, 또 하나의 세계</h3><p>책 읽는 것을 좋아합니다. 새로운 이야기와 생각을 만나고, 한 페이지씩 읽어 내려가는 시간 자체를 즐깁니다. 전공 공부를 벗어나 다른 시선을 만날 수 있다는 것도 독서의 매력입니다.</p></article>
-<article class="card life-card webtoon"><div class="life-icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="4" width="28" height="40" rx="5"/><path d="M15 10h18v12H15zM15 27h18v9H15zM21 40h6M18 17l4-4 4 5 4-3"/></svg></div><span class="tag">03 / WEBTOON · FAVORITE</span><h3>웹툰에는 누구보다 진심</h3><p>웹툰은 정말 좋아하는 취미입니다. 매력적인 캐릭터와 흥미진진한 전개, 다음 화가 궁금해지는 이야기까지. 현실에서 잠시 벗어나 작품의 세계관에 푹 빠지는 즐거움을 좋아합니다.</p><div class="life-quote">“한 화만 더 보고 자야지.”</div></article>
-<article class="card life-card"><div class="life-icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="m24 5 5 13 14 1-11 9 4 14-12-8-12 8 4-14-11-9 14-1zM39 5v8m-4-4h8"/></svg></div><span class="tag">04 / FAN LIFE</span><h3>연예인을 좋아하는 즐거움</h3><p>좋아하는 연예인들의 다양한 매력과 무대, 콘텐츠를 즐기는 것도 일상의 활력소입니다. 특히 아이돌에 관심이 많으며, 각자의 개성과 분위기를 감상하는 재미를 좋아합니다.</p></article></div>
-<article class="taste-panel"><div class="eyebrow">MY PERSONAL TASTE / IDEAL TYPE</div><h3>나만의 이상형 리스트</h3><p>좋아하는 연예인들로 살펴보는 한수용의 개인적인 취향.</p><div class="taste-names"><div><small>01</small><strong>강해린</strong></div><div><small>02</small><strong>영서</strong></div><div><small>03</small><strong>유나</strong></div><div><small>04</small><strong>백지헌</strong></div><div><small>05</small><strong>이채영</strong></div></div><details><summary>이상형 상세보기</summary><p>강해린, 영서, 유나, 백지헌, 이채영 — 개인적으로 좋아하는 연예인이자 이상형으로 꼽는 다섯 명입니다.</p></details></article></section>
-<section class="contact" id="contact"><div><div class="eyebrow">04 / Get in touch</div><h2>연락하기</h2><p>학업, 진로 및 교류에 관한 연락을 환영합니다.</p><a href="mailto:gkstndyd12345@naver.com">gkstndyd12345@naver.com</a></div><div class="actions" style="margin:0"><a class="btn" href="mailto:gkstndyd12345@naver.com">이메일 보내기 ↗</a><button class="btn" id="copyEmail">주소 복사</button><span id="copyStatus" role="status"></span></div></section>
-</main><footer><div class="wrap">© 2026 한수용 · Personal Portfolio</div></footer>
+
+<article class="card life-card">
+<div class="life-icon">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+<path d="M15 24h18M9 15v18m6-21v24m18-24v24m6-21v18M5 20v8m38-8v8"/>
+</svg>
+</div>
+<span class="tag">01 / FITNESS</span>
+<h3>헬스, 나를 단련하는 시간</h3>
+<p>운동하는 즐거움을 좋아합니다. 키 180cm, 몸무게 71kg. 열심히 운동해도 살이 잘 붙지 않는 것이 요즘의 현실적인 고민입니다. 조금 더 건강하고 탄탄한 몸을 만들고 싶습니다.</p>
+<details>
+<summary>개인 프로필 상세보기</summary>
+<dl class="facts">
+<div><dt>키</dt><dd>180cm</dd></div>
+<div><dt>몸무게</dt><dd>71kg</dd></div>
+<div><dt>취미</dt><dd>헬스</dd></div>
+<div><dt>관심 목표</dt><dd>체중 증가</dd></div>
+</dl>
+</details>
+</article>
+
+<article class="card life-card">
+<div class="life-icon">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+<path d="M24 12Q14 5 5 10v27q10-5 19 2 9-7 19-2V10q-9-5-19 2v27M10 17l9 2m-9 6 9 2m10-8 9-2m-9 10 9-2"/>
+</svg>
+</div>
+<span class="tag">02 / READING</span>
+<h3>책 한 권, 또 하나의 세계</h3>
+<p>책 읽는 것을 좋아합니다. 새로운 이야기와 생각을 만나고, 한 페이지씩 읽어 내려가는 시간 자체를 즐깁니다. 전공 공부를 벗어나 다른 시선을 만날 수 있다는 것도 독서의 매력입니다.</p>
+</article>
+
+<article class="card life-card webtoon">
+<div class="life-icon">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+<rect x="10" y="4" width="28" height="40" rx="5"/>
+<path d="M15 10h18v12H15zM15 27h18v9H15zM21 40h6M18 17l4-4 4 5 4-3"/>
+</svg>
+</div>
+<span class="tag">03 / WEBTOON · FAVORITE</span>
+<h3>웹툰에는 누구보다 진심</h3>
+<p>웹툰은 정말 좋아하는 취미입니다. 매력적인 캐릭터와 흥미진진한 전개, 다음 화가 궁금해지는 이야기까지. 현실에서 잠시 벗어나 작품의 세계관에 푹 빠지는 즐거움을 좋아합니다.</p>
+<div class="life-quote">“한 화만 더 보고 자야지.”</div>
+</article>
+
+<article class="card life-card">
+<div class="life-icon">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+<path d="m24 5 5 13 14 1-11 9 4 14-12-8-12 8 4-14-11-9 14-1zM39 5v8m-4-4h8"/>
+</svg>
+</div>
+<span class="tag">04 / FAN LIFE</span>
+<h3>연예인을 좋아하는 즐거움</h3>
+<p>좋아하는 연예인들의 다양한 매력과 무대, 콘텐츠를 즐기는 것도 일상의 활력소입니다. 특히 아이돌에 관심이 많으며, 각자의 개성과 분위기를 감상하는 재미를 좋아합니다.</p>
+</article>
+</div>
+
+<article class="taste-panel">
+<div class="eyebrow">MY PERSONAL TASTE / IDEAL TYPE</div>
+<h3>나만의 이상형 리스트</h3>
+<p>좋아하는 연예인들로 살펴보는 한수용의 개인적인 취향.</p>
+
+<div class="taste-names">
+<div><small>01</small><strong>강해린</strong></div>
+<div><small>02</small><strong>영서</strong></div>
+<div><small>03</small><strong>유나</strong></div>
+<div><small>04</small><strong>백지헌</strong></div>
+<div><small>05</small><strong>이채영</strong></div>
+</div>
+
+<details>
+<summary>이상형 상세보기</summary>
+<p>강해린, 영서, 유나, 백지헌, 이채영 — 개인적으로 좋아하는 연예인이자 이상형으로 꼽는 다섯 명입니다.</p>
+</details>
+</article>
+</section>
+
+<section class="contact" id="contact">
+<div>
+<div class="eyebrow">04 / Get in touch</div>
+<h2>연락하기</h2>
+<p>학업, 진로 및 교류에 관한 연락을 환영합니다.</p>
+<a href="mailto:gkstndyd12345@naver.com">gkstndyd12345@naver.com</a>
+</div>
+<div class="actions" style="margin:0">
+<a class="btn" href="mailto:gkstndyd12345@naver.com">이메일 보내기 ↗</a>
+<button class="btn" id="copyEmail">주소 복사</button>
+<span id="copyStatus" role="status"></span>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">© 2026 한수용 · Personal Portfolio</div>
+</footer>
+
 <script>
-const menu=document.getElementById('menuToggle'),links=document.getElementById('navLinks');
-function closeMenu(){links.classList.remove('open');menu.setAttribute('aria-expanded','false');}
-menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
-links.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+// 모바일 메뉴 및 키보드 접근성
+const menu=document.getElementById('menuToggle');
+const links=document.getElementById('navLinks');
+
+function closeMenu(){
+links.classList.remove('open');
+menu.setAttribute('aria-expanded','false');
+}
+
+menu.addEventListener('click',()=>{
+const open=links.classList.toggle('open');
+menu.setAttribute('aria-expanded',String(open));
+});
+
+links.addEventListener('click',e=>{
+const link=e.target.closest('a');
+if(!link)return;
+const wasOpen=links.classList.contains('open');
+closeMenu();
+
+if(wasOpen && e.detail===0){
+const target=document.getElementById(link.hash.slice(1));
+if(target){
+target.setAttribute('tabindex','-1');
+target.focus({preventScroll:true});
+}
+}
+});
+
+document.addEventListener('keydown',e=>{
+if(e.key==='Escape' && links.classList.contains('open')){
+closeMenu();
+menu.focus();
+}
+});
+
 matchMedia('(max-width:760px)').addEventListener('change',closeMenu);
-document.getElementById('copyEmail').addEventListener('click',async()=>{const status=document.getElementById('copyStatus');try{await navigator.clipboard.writeText('gkstndyd12345@naver.com');status.textContent='복사 완료';}catch{status.textContent='복사 권한이 없어 이메일 주소를 직접 선택해 주세요.';}});
-const scene=document.getElementById('sceneMotion'),frame=scene.closest('.scene-frame'),toggle=document.getElementById('motionToggle'),status=document.getElementById('motionStatus');
-const reduced=matchMedia('(prefers-reduced-motion: reduce)'),mouse=matchMedia('(hover: hover) and (pointer: fine)');
-let paused=false,raf=null,last=null,elapsed=0,tx=0,ty=0,x=0,y=0,scrollY=0;
+
+// 이메일 주소 복사
+document.getElementById('copyEmail').addEventListener('click',async()=>{
+const status=document.getElementById('copyStatus');
+try{
+await navigator.clipboard.writeText('gkstndyd12345@naver.com');
+status.textContent='복사 완료';
+}catch{
+status.textContent='복사 권한이 없어 이메일 주소를 직접 선택해 주세요.';
+}
+});
+
+// 작업실 애니메이션
+const scene=document.getElementById('sceneMotion');
+const frame=scene.closest('.scene-frame');
+const toggle=document.getElementById('motionToggle');
+const status=document.getElementById('motionStatus');
+
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const mouse=matchMedia('(hover: hover) and (pointer: fine)');
+
+let paused=false;
+let raf=null;
+let last=null;
+let elapsed=0;
+let tx=0;
+let ty=0;
+let x=0;
+let y=0;
+let scrollY=0;
+
 const clamp=(n,min,max)=>Math.min(max,Math.max(min,n));
-function resetPointer(){tx=0;ty=0;}
-frame.addEventListener('pointermove',e=>{if(!mouse.matches||e.pointerType!=='mouse')return;const r=frame.getBoundingClientRect();tx=clamp((e.clientX-r.left)/r.width*2-1,-1,1);ty=clamp((e.clientY-r.top)/r.height*2-1,-1,1);},{passive:true});
-frame.addEventListener('pointerleave',resetPointer);mouse.addEventListener('change',resetPointer);
-function draw(now){raf=null;if(paused||reduced.matches||document.hidden)return;const dt=last===null?0:Math.min(now-last,50);last=now;elapsed+=dt;const ease=1-Math.exp(-dt/160);x+=(tx-x)*ease;y+=(ty-y)*ease;scrollY+=(clamp(window.scrollY*.05,0,15)-scrollY)*ease;const floating=5*Math.sin(elapsed*Math.PI*2/10000);scene.style.transform=`translate3d(${mouse.matches?x*7:0}px,${floating-scrollY+(mouse.matches?y*5:0)}px,0) rotateX(${mouse.matches?-y*5:0}deg) rotateY(${mouse.matches?x*5:0}deg)`;raf=requestAnimationFrame(draw);}
-function sync(){if(raf!==null){cancelAnimationFrame(raf);raf=null;}last=null;const off=paused||reduced.matches;toggle.disabled=reduced.matches;toggle.setAttribute('aria-pressed',String(off));toggle.textContent=off?'움직임 재개':'움직임 멈춤';status.textContent=reduced.matches?'시스템 모션 감소 설정 적용':paused?'모션 정지':document.hidden?'탭 비활성화':'모션 사용 중';if(off){scene.style.transform='none';resetPointer();x=y=scrollY=0;}else if(!document.hidden){raf=requestAnimationFrame(draw);}}
-toggle.addEventListener('click',()=>{paused=!paused;sync();});reduced.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);sync();
+
+function resetPointer(){
+tx=0;
+ty=0;
+}
+
+frame.addEventListener('pointermove',e=>{
+if(!mouse.matches || e.pointerType!=='mouse')return;
+const r=frame.getBoundingClientRect();
+tx=clamp((e.clientX-r.left)/r.width*2-1,-1,1);
+ty=clamp((e.clientY-r.top)/r.height*2-1,-1,1);
+},{passive:true});
+
+frame.addEventListener('pointerleave',resetPointer);
+mouse.addEventListener('change',resetPointer);
+
+function draw(now){
+raf=null;
+if(paused || reduced.matches || document.hidden)return;
+
+const dt=last===null?0:Math.min(now-last,50);
+last=now;
+elapsed+=dt;
+
+const ease=1-Math.exp(-dt/160);
+x+=(tx-x)*ease;
+y+=(ty-y)*ease;
+scrollY+=(clamp(window.scrollY*.05,0,15)-scrollY)*ease;
+
+const floating=5*Math.sin(elapsed*Math.PI*2/10000);
+
+scene.style.transform=
+`translate3d(${mouse.matches?x*7:0}px,
+${floating-scrollY+(mouse.matches?y*5:0)}px,0)
+rotateX(${mouse.matches?-y*5:0}deg)
+rotateY(${mouse.matches?x*5:0}deg)`;
+
+raf=requestAnimationFrame(draw);
+}
+
+function sync(){
+if(raf!==null){
+cancelAnimationFrame(raf);
+raf=null;
+}
+
+last=null;
+const off=paused||reduced.matches;
+
+toggle.disabled=reduced.matches;
+toggle.setAttribute('aria-pressed',String(off));
+toggle.textContent=off?'움직임 재개':'움직임 멈춤';
+
+status.textContent=reduced.matches
+?'시스템 모션 감소 설정 적용'
+:paused
+?'모션 정지'
+:document.hidden
+?'탭 비활성화'
+:'모션 사용 중';
+
+if(off){
+scene.style.transform='none';
+resetPointer();
+x=y=scrollY=0;
+}else if(!document.hidden){
+raf=requestAnimationFrame(draw);
+}
+}
+
+toggle.addEventListener('click',()=>{
+paused=!paused;
+sync();
+});
+
+reduced.addEventListener('change',sync);
+document.addEventListener('visibilitychange',sync);
+sync();
 </script>
+
 </body>
 </html>

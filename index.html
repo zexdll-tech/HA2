@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -17,7 +18,6 @@
 }
 
 *{box-sizing:border-box}
-
 html{scroll-padding-top:100px}
 
 body{
@@ -33,9 +33,7 @@ a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer}
 button,a{-webkit-tap-highlight-color:transparent}
 
-a:focus-visible,
-button:focus-visible,
-summary:focus-visible{
+a:focus-visible,button:focus-visible,summary:focus-visible{
     outline:3px solid #428dcc;
     outline-offset:4px;
 }
@@ -345,8 +343,6 @@ footer{
     color:var(--muted);
 }
 
-/* 일상 소개 영역 */
-
 .life-banner{
     position:relative;
     overflow:hidden;
@@ -483,17 +479,10 @@ footer{
     margin-top:5px;
 }
 
-/* 모바일 반응형 */
-
 @media(max-width:760px){
-
     .wrap{width:calc(100% - 36px)}
     .nav{min-height:64px}
-
-    .menu-toggle{
-        display:inline-flex;
-        padding:7px 12px;
-    }
+    .menu-toggle{display:inline-flex;padding:7px 12px}
 
     .navlinks{
         display:none;
@@ -520,292 +509,264 @@ footer{
 
     .hero h1{font-size:58px}
     .lead{font-size:15px}
-
     .scene-frame{padding:20px 12px 14px}
-
     .metric{padding:16px 12px}
     .metric strong{font-size:25px}
     .metric small{font-size:11px}
-
     .section{padding-top:48px}
     .section h2{font-size:28px}
-
     .cards{grid-template-columns:1fr}
     .card{padding:22px}
-
-    .contact{
-        margin-top:48px;
-        padding:26px;
-    }
-
-    .contact .btn{
-        max-width:100%;
-        overflow-wrap:anywhere;
-    }
-
+    .contact{margin-top:48px;padding:26px}
+    .contact .btn{max-width:100%;overflow-wrap:anywhere}
     .brand{font-size:13px}
-
     .life-banner{padding:25px}
     .taste-panel{padding:22px}
-
-    .taste-names{
-        grid-template-columns:repeat(2,minmax(0,1fr));
-    }
-
+    .taste-names{grid-template-columns:repeat(2,minmax(0,1fr))}
     .taste-names div{padding:14px}
 }
 
-/* 화면 폭 600px 이하에서 카드 한 줄에 하나씩 표시 */
-
-@media(max-width:600px){
-
-    .cards,
-    .life-grid,
-    .taste-names{
-        grid-template-columns:minmax(0,1fr);
-    }
-
-    .cards > *,
-    .taste-names > *{
-        min-width:0;
-    }
-}
-
 @media(max-width:350px){
-
     .metric strong{font-size:21px}
     .metric{padding:12px 8px}
     .facts{grid-template-columns:1fr}
 }
 
 @media(prefers-reduced-motion:reduce){
-
-    .scene-motion{
-        transform:none!important;
-    }
+    .scene-motion{transform:none!important}
 }
-
 </style>
 </head>
 
 <body>
 
 <header>
-<nav class="wrap nav" aria-label="주 메뉴">
+    <nav class="wrap nav" aria-label="주 메뉴">
 
-    <a class="brand" href="#home">
-        <span class="mark">HS</span>
-        HAN SUYONG
-    </a>
+        <a class="brand" href="#home">
+            <span class="mark">HS</span>
+            HAN SUYONG
+        </a>
 
-    <button class="btn menu-toggle"
-        id="menuToggle"
-        aria-expanded="false"
-        aria-controls="navLinks">
-        메뉴
-    </button>
+        <button class="btn menu-toggle"
+                id="menuToggle"
+                aria-expanded="false"
+                aria-controls="navLinks">
+            메뉴
+        </button>
 
-    <div class="navlinks" id="navLinks">
-        <a href="#home">소개</a>
-        <a href="#education">학업</a>
-        <a href="#career">진로</a>
-        <a href="#personal">일상</a>
-        <a href="#contact">연락</a>
-    </div>
+        <div class="navlinks" id="navLinks">
+            <a href="#home">소개</a>
+            <a href="#education">학업</a>
+            <a href="#career">진로</a>
+            <a href="#projects">프로젝트</a>
+            <a href="#personal">일상</a>
+            <a href="#contact">연락</a>
+        </div>
 
-</nav>
+    </nav>
 </header>
 
 <main class="wrap">
 
-<!-- 메인 소개 영역 -->
+<!-- 메인 소개 -->
 
 <section class="hero" id="home">
 
-<div>
+    <div>
+        <div class="eyebrow">
+            Personal portfolio / 2026
+        </div>
 
-    <div class="eyebrow">
-        Personal portfolio / 2026
+        <h1>
+            한수용
+            <span>기본에 충실하게, 더 넓은 미래로.</span>
+        </h1>
+
+        <p class="lead">
+            가톨릭대학교 경영학과 3학년 2학기에 재학 중이며,
+            회계학을 복수전공하고 있습니다.
+            경영과 회계의 지식을 바탕으로
+            공기업과 금융권에서의 미래를 준비하고 있습니다.
+        </p>
+
+        <div class="actions">
+            <a class="btn primary" href="#education">
+                프로필 자세히 보기 →
+            </a>
+            <a class="btn" href="#contact">
+                연락하기
+            </a>
+        </div>
     </div>
 
-    <h1>
-        한수용
-        <span>기본에 충실하게, 더 넓은 미래로.</span>
-    </h1>
+    <figure class="scene-frame" style="margin:0">
 
-    <p class="lead">
-        가톨릭대학교 경영학과 3학년 2학기에 재학 중이며,
-        회계학을 복수전공하고 있습니다.
-        경영과 회계의 지식을 바탕으로
-        공기업과 금융권에서의 미래를 준비하고 있습니다.
-    </p>
+        <div class="scene-motion" id="sceneMotion">
 
-    <div class="actions">
-        <a class="btn primary" href="#education">
-            프로필 자세히 보기 →
-        </a>
+            <svg viewBox="0 0 460 350"
+                 role="img"
+                 aria-labelledby="sceneTitle sceneDesc"
+                 xmlns="http://www.w3.org/2000/svg">
 
-        <a class="btn" href="#contact">
-            연락하기
-        </a>
-    </div>
+                <title id="sceneTitle">
+                    미래를 준비하는 푸른 작업실
+                </title>
 
-</div>
+                <desc id="sceneDesc">
+                    책, 노트북, 성장 그래프,
+                    균형 잡힌 저울을 배치한 추상적인 작업 공간
+                </desc>
 
-<figure class="scene-frame" style="margin:0">
+                <defs>
+                    <linearGradient id="wall" x2="1" y2="1">
+                        <stop stop-color="#d7eaff"/>
+                        <stop offset="1" stop-color="#f5fbff"/>
+                    </linearGradient>
 
-<div class="scene-motion" id="sceneMotion">
+                    <linearGradient id="desk" x2="0" y2="1">
+                        <stop stop-color="#ffffff"/>
+                        <stop offset="1" stop-color="#c6dff2"/>
+                    </linearGradient>
+                </defs>
 
-<svg viewBox="0 0 460 350"
-     role="img"
-     aria-labelledby="sceneTitle sceneDesc"
-     xmlns="http://www.w3.org/2000/svg">
+                <circle cx="232" cy="154" r="145"
+                        fill="url(#wall)"/>
 
-<title id="sceneTitle">
-미래를 준비하는 푸른 작업실
-</title>
+                <path d="M52 290H410"
+                      stroke="#a5c4dd"
+                      stroke-dasharray="4 7"/>
 
-<desc id="sceneDesc">
-책, 노트북, 성장 그래프, 균형 잡힌 저울을 배치한 추상적인 작업 공간
-</desc>
+                <rect x="80" y="45"
+                      width="130" height="103"
+                      rx="10" fill="white"
+                      stroke="#a9c9e2"/>
 
-<defs>
+                <path d="M94 124H196M94 104H196M94 84H196"
+                      stroke="#e0edf7"/>
 
-<linearGradient id="wall" x2="1" y2="1">
-    <stop stop-color="#d7eaff"/>
-    <stop offset="1" stop-color="#f5fbff"/>
-</linearGradient>
+                <path d="M98 118L121 100 140 108 160 78 188 65"
+                      stroke="#317ab1"
+                      stroke-width="3"
+                      fill="none"
+                      stroke-linecap="round"/>
 
-<linearGradient id="desk" x2="0" y2="1">
-    <stop stop-color="#ffffff"/>
-    <stop offset="1" stop-color="#c6dff2"/>
-</linearGradient>
+                <circle cx="188" cy="65" r="5"
+                        fill="#317ab1"/>
 
-</defs>
+                <rect x="265" y="48"
+                      width="115" height="100"
+                      rx="10" fill="#f9fcff"
+                      stroke="#a9c9e2"/>
 
-<circle cx="232" cy="154" r="145" fill="url(#wall)"/>
+                <path d="M322 68V126M295 126H349M285 84H359M298 84L284 111H312ZM346 84L332 111H360Z"
+                      fill="none"
+                      stroke="#477da7"
+                      stroke-width="2.5"
+                      stroke-linejoin="round"/>
 
-<path d="M52 290H410"
-      stroke="#a5c4dd"
-      stroke-dasharray="4 7"/>
+                <path d="M54 240H407L386 265H73Z"
+                      fill="url(#desk)"
+                      stroke="#9ebed8"/>
 
-<rect x="80" y="45" width="130" height="103"
-      rx="10" fill="white" stroke="#a9c9e2"/>
+                <path d="M83 265V313M378 265V313"
+                      stroke="#7499b9"
+                      stroke-width="7"
+                      stroke-linecap="round"/>
 
-<path d="M94 124H196M94 104H196M94 84H196"
-      stroke="#e0edf7"/>
+                <rect x="153" y="145"
+                      width="158" height="92"
+                      rx="8" fill="#244968"/>
 
-<path d="M98 118L121 100 140 108 160 78 188 65"
-      stroke="#317ab1"
-      stroke-width="3"
-      fill="none"
-      stroke-linecap="round"/>
+                <rect x="161" y="153"
+                      width="142" height="76"
+                      rx="4" fill="#edf7ff"/>
 
-<circle cx="188" cy="65" r="5" fill="#317ab1"/>
+                <path d="M175 171H232M175 181H215"
+                      stroke="#82adce"
+                      stroke-width="3"
+                      stroke-linecap="round"/>
 
-<rect x="265" y="48" width="115" height="100"
-      rx="10" fill="#f9fcff" stroke="#a9c9e2"/>
+                <rect x="176" y="201"
+                      width="13" height="18"
+                      rx="2" fill="#b2d4ec"/>
 
-<path d="M322 68V126M295 126H349M285 84H359M298 84L284 111H312ZM346 84L332 111H360Z"
-      fill="none"
-      stroke="#477da7"
-      stroke-width="2.5"
-      stroke-linejoin="round"/>
+                <rect x="197" y="192"
+                      width="13" height="27"
+                      rx="2" fill="#75b0db"/>
 
-<path d="M54 240H407L386 265H73Z"
-      fill="url(#desk)"
-      stroke="#9ebed8"/>
+                <rect x="218" y="181"
+                      width="13" height="38"
+                      rx="2" fill="#317ab1"/>
 
-<path d="M83 265V313M378 265V313"
-      stroke="#7499b9"
-      stroke-width="7"
-      stroke-linecap="round"/>
+                <circle cx="268" cy="192" r="21"
+                        fill="none"
+                        stroke="#b9d9ed"
+                        stroke-width="8"/>
 
-<rect x="153" y="145" width="158" height="92"
-      rx="8" fill="#244968"/>
+                <path d="M268 171A21 21 0 0 1 289 192"
+                      stroke="#317ab1"
+                      stroke-width="8"
+                      fill="none"/>
 
-<rect x="161" y="153" width="142" height="76"
-      rx="4" fill="#edf7ff"/>
+                <path d="M143 237H321L335 244H129Z"
+                      fill="#91b5d2"/>
 
-<path d="M175 171H232M175 181H215"
-      stroke="#82adce"
-      stroke-width="3"
-      stroke-linecap="round"/>
+                <rect x="75" y="224"
+                      width="65" height="14"
+                      rx="3" fill="#6b9ec5"/>
 
-<rect x="176" y="201" width="13" height="18"
-      rx="2" fill="#b2d4ec"/>
+                <rect x="81" y="210"
+                      width="57" height="12"
+                      rx="3" fill="#fff"
+                      stroke="#9ebed8"/>
 
-<rect x="197" y="192" width="13" height="27"
-      rx="2" fill="#75b0db"/>
+                <rect x="72" y="197"
+                      width="60" height="12"
+                      rx="3" fill="#305e84"/>
 
-<rect x="218" y="181" width="13" height="38"
-      rx="2" fill="#317ab1"/>
+                <path d="M350 211L356 238H380L386 211Z"
+                      fill="#c4dff2"
+                      stroke="#80a8c8"/>
 
-<circle cx="268" cy="192" r="21"
-        fill="none"
-        stroke="#b9d9ed"
-        stroke-width="8"/>
+                <path d="M368 212Q343 182 350 172Q369 181 368 212M369 212Q390 175 397 184Q397 201 369 212M368 210Q365 171 376 166Q387 184 368 210"
+                      fill="#77aebc"
+                      stroke="#477f94"/>
 
-<path d="M268 171A21 21 0 0 1 289 192"
-      stroke="#317ab1"
-      stroke-width="8"
-      fill="none"/>
+                <path d="M44 157H61M52 149V165M399 93H413M406 86V100"
+                      stroke="#91b8d8"
+                      stroke-width="2"
+                      stroke-linecap="round"/>
 
-<path d="M143 237H321L335 244H129Z"
-      fill="#91b5d2"/>
+            </svg>
+        </div>
 
-<rect x="75" y="224" width="65" height="14"
-      rx="3" fill="#6b9ec5"/>
+        <figcaption class="scene-caption">
 
-<rect x="81" y="210" width="57" height="12"
-      rx="3" fill="#fff" stroke="#9ebed8"/>
+            푸른 작업실 — 책은 배움,
+            저울은 회계와 균형,
+            성장 그래프는 꾸준한 발전을 상징합니다.
 
-<rect x="72" y="197" width="60" height="12"
-      rx="3" fill="#305e84"/>
+            <div class="scene-controls">
 
-<path d="M350 211L356 238H380L386 211Z"
-      fill="#c4dff2"
-      stroke="#80a8c8"/>
+                <span id="motionStatus" aria-live="polite">
+                    모션 사용 중
+                </span>
 
-<path d="M368 212Q343 182 350 172Q369 181 368 212M369 212Q390 175 397 184Q397 201 369 212M368 210Q365 171 376 166Q387 184 368 210"
-      fill="#77aebc"
-      stroke="#477f94"/>
+                <button class="btn"
+                        id="motionToggle"
+                        aria-pressed="false">
+                    움직임 멈춤
+                </button>
 
-<path d="M44 157H61M52 149V165M399 93H413M406 86V100"
-      stroke="#91b8d8"
-      stroke-width="2"
-      stroke-linecap="round"/>
+            </div>
+        </figcaption>
 
-</svg>
-
-</div>
-
-<figcaption class="scene-caption">
-
-    푸른 작업실 — 책은 배움, 저울은 회계와 균형,
-    성장 그래프는 꾸준한 발전을 상징합니다.
-
-    <div class="scene-controls">
-
-        <span id="motionStatus" aria-live="polite">
-            모션 사용 중
-        </span>
-
-        <button class="btn"
-                id="motionToggle"
-                aria-pressed="false">
-            움직임 멈춤
-        </button>
-
-    </div>
-
-</figcaption>
-
-</figure>
+    </figure>
 
 </section>
 
-<!-- 학점 및 재학 정보 -->
+<!-- 핵심 학업 정보 -->
 
 <div class="metrics" aria-label="핵심 학업 정보">
 
@@ -827,550 +788,518 @@ footer{
 
 </div>
 
-<!-- 학업 영역 -->
+<!-- 01 학업과 전공 -->
 
 <section class="section" id="education">
 
-<div class="eyebrow">01 / Education</div>
+    <div class="eyebrow">01 / Education</div>
+    <h2>학업과 전공</h2>
 
-<h2>학업과 전공</h2>
+    <div class="cards">
 
-<div class="cards">
+        <article class="card">
 
-<article class="card">
+            <span class="tag">주전공</span>
+            <h3>가톨릭대학교 경영학과</h3>
 
-    <span class="tag">주전공</span>
+            <p>
+                조직과 기업의 의사결정을 이해하며
+                경영학의 기반을 쌓고 있습니다.
+            </p>
 
-    <h3>가톨릭대학교 경영학과</h3>
+            <details>
+                <summary>상세보기</summary>
+                <p>
+                    현재 3학년 2학기 재학 중이며
+                    전체 학점은 3.6,
+                    전공 학점은 3.88입니다.
+                </p>
+            </details>
 
-    <p>
-        조직과 기업의 의사결정을 이해하며
-        경영학의 기반을 쌓고 있습니다.
-    </p>
+        </article>
 
-    <details>
-        <summary>상세보기</summary>
-        <p>
-            현재 3학년 2학기 재학 중이며
-            전체 학점은 3.6, 전공 학점은 3.88입니다.
-        </p>
-    </details>
+        <article class="card">
 
-</article>
+            <span class="tag">복수전공</span>
+            <h3>회계학과</h3>
 
-<article class="card">
+            <p>
+                경영학과 함께 회계학을 공부하며
+                재무적 관점을 넓혀가고 있습니다.
+            </p>
 
-    <span class="tag">복수전공</span>
+            <details>
+                <summary>상세보기</summary>
+                <p>
+                    회계 지식을 경영 의사결정과
+                    연결하는 역량을 발전시키고자 합니다.
+                </p>
+            </details>
 
-    <h3>회계학과</h3>
+        </article>
 
-    <p>
-        경영학과 함께 회계학을 공부하며
-        재무적 관점을 넓혀가고 있습니다.
-    </p>
-
-    <details>
-        <summary>상세보기</summary>
-        <p>
-            회계 지식을 경영 의사결정과 연결하는
-            역량을 발전시키고자 합니다.
-        </p>
-    </details>
-
-</article>
-
-</div>
+    </div>
 
 </section>
 
-<!-- 진로 영역 -->
+<!-- 02 앞으로의 방향 -->
 
 <section class="section" id="career">
 
-<div class="eyebrow">02 / Career direction</div>
+    <div class="eyebrow">02 / Career direction</div>
+    <h2>앞으로의 방향</h2>
 
-<h2>앞으로의 방향</h2>
+    <div class="cards">
 
-<div class="cards">
+        <article class="card">
 
-<article class="card">
+            <span class="tag">희망 진로 01</span>
+            <h3>공기업</h3>
 
-    <span class="tag">희망 진로 01</span>
+            <p>
+                공공성과 책임을 바탕으로
+                사회에 기여하는 진로에 관심이 있습니다.
+            </p>
 
-    <h3>공기업</h3>
+            <details>
+                <summary>상세보기</summary>
+                <p>
+                    경영·회계 지식을 활용할 수 있는
+                    사무, 재무, 회계 관련 직무를
+                    탐색하고자 합니다.
+                </p>
+            </details>
 
-    <p>
-        공공성과 책임을 바탕으로
-        사회에 기여하는 진로에 관심이 있습니다.
-    </p>
+        </article>
 
-    <details>
-        <summary>상세보기</summary>
-        <p>
-            경영·회계 지식을 활용할 수 있는
-            사무, 재무, 회계 관련 직무를 탐색하고자 합니다.
-        </p>
-    </details>
+        <article class="card">
 
-</article>
+            <span class="tag">희망 진로 02</span>
+            <h3>금융권</h3>
 
-<article class="card">
+            <p>
+                재무 정보와 금융에 대한 이해를 토대로
+                전문성을 키워가고자 합니다.
+            </p>
 
-    <span class="tag">희망 진로 02</span>
+            <details>
+                <summary>상세보기</summary>
+                <p>
+                    금융기관의 다양한 직무와 요구 역량을
+                    살펴보며 진로를 구체화할 계획입니다.
+                </p>
+            </details>
 
-    <h3>금융권</h3>
+        </article>
 
-    <p>
-        재무 정보와 금융에 대한 이해를 토대로
-        전문성을 키워가고자 합니다.
-    </p>
+        <article class="card">
 
-    <details>
-        <summary>상세보기</summary>
-        <p>
-            금융기관의 다양한 직무와 요구 역량을
-            살펴보며 진로를 구체화할 계획입니다.
-        </p>
-    </details>
+            <span class="tag">향후 일정</span>
+            <h3>사회복무요원 복무 예정</h3>
 
-</article>
+            <p>
+                향후 사회복무요원으로 복무할 예정입니다.
+            </p>
 
-<article class="card">
+            <details>
+                <summary>상세보기</summary>
+                <p>
+                    구체적인 복무 일정은
+                    아직 기재하지 않았습니다.
+                </p>
+            </details>
 
-    <span class="tag">향후 일정</span>
+        </article>
 
-    <h3>사회복무요원 복무 예정</h3>
-
-    <p>
-        향후 사회복무요원으로 복무할 예정입니다.
-    </p>
-
-    <details>
-        <summary>상세보기</summary>
-        <p>
-            구체적인 복무 일정은 아직 기재하지 않았습니다.
-        </p>
-    </details>
-
-</article>
-
-</div>
+    </div>
 
 </section>
 
-<!-- 일상 및 취미 영역 -->
+<!-- 03 프로젝트 경험 및 활동 -->
+
+<section class="section" id="projects">
+
+    <div class="eyebrow">03 / Project experience</div>
+
+    <h2>프로젝트 경험 및 활동</h2>
+
+    <div class="cards">
+
+        <article class="card" style="grid-column:1/-1">
+
+            <div class="life-icon">
+
+                <svg viewBox="0 0 48 48"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2.2"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <rect x="5" y="6"
+                          width="38" height="28"
+                          rx="3"/>
+
+                    <path d="M24 34V43M14 43H34"/>
+
+                    <path d="M11 27V20M19 27V15M27 27V18M35 27V11"/>
+
+                </svg>
+
+            </div>
+
+            <span class="tag">TEAM PROJECT / PPT</span>
+
+            <h3>발표 자료 기획 및 콘텐츠 시각화</h3>
+
+            <p>
+                대학 팀 프로젝트에서 발표 자료 기획 및
+                제작을 담당하였습니다.
+                팀원들의 조사 내용을 체계적으로 정리하고,
+                프로젝트의 핵심 메시지가 효과적으로
+                전달될 수 있도록 슬라이드 구성과
+                디자인을 설계하였습니다.
+            </p>
+
+            <details>
+
+                <summary>상세보기</summary>
+
+                <p>
+                    <strong>주요 수행 역할</strong><br>
+                    · 팀 프로젝트 조사 자료 정리 및 구조화<br>
+                    · 발표 자료 구성 및 스토리라인 기획<br>
+                    · 핵심 정보 시각화 및 PPT 디자인<br>
+                    · 발표 목적에 맞는 정보 전달 방식 구성
+                </p>
+
+                <p>
+                    <strong>경험을 통해 기른 역량</strong><br>
+                    정보 구조화 능력, 콘텐츠 시각화 역량,
+                    팀원 간 협업 및 커뮤니케이션 능력을
+                    기르고자 하였습니다.
+                </p>
+
+            </details>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- 04 일상 -->
 
 <section class="section" id="personal">
 
-<div class="eyebrow">03 / Beyond academics</div>
+    <div class="eyebrow">04 / Beyond academics</div>
 
-<h2>일상 속의 한수용</h2>
+    <h2>일상 속의 한수용</h2>
 
-<div class="life-banner">
+    <div class="life-banner">
 
-    <div class="eyebrow">
-        OFF THE CLOCK / MY LIFESTYLE
-    </div>
+        <div class="eyebrow">
+            OFF THE CLOCK / MY LIFESTYLE
+        </div>
 
-    <h3>좋아하는 것에는 진심으로.</h3>
-
-    <p>
-        공부할 때는 진지하게, 좋아하는 것을 즐길 때는
-        누구보다 열정적으로. 운동으로 에너지를 채우지만,
-        생각보다 조용하고 여유로운 취미생활을 좋아합니다.
-        책과 웹툰 속 이야기에 몰입하거나 반려견과 함께
-        시간을 보내고, 좋아하는 연예인들을 응원하는 것도
-        일상의 즐거움입니다.
-    </p>
-
-    <div class="life-chips">
-        <span>FITNESS</span>
-        <span>BOOKS</span>
-        <span>WEBTOON</span>
-        <span>K-POP & CELEBRITIES</span>
-        <span>DOG LOVER</span>
-        <span>QUIET LIFE</span>
-        <span>ISTP</span>
-    </div>
-
-</div>
-
-<div class="cards life-grid">
-
-<!-- 헬스 -->
-
-<article class="card life-card">
-
-    <div class="life-icon">
-
-        <svg viewBox="0 0 48 48"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="2.5"
-             stroke-linecap="round"
-             aria-hidden="true">
-
-            <path d="M15 24h18M9 15v18m6-21v24m18-24v24m6-21v18M5 20v8m38-8v8"/>
-
-        </svg>
-
-    </div>
-
-    <span class="tag">01 / FITNESS</span>
-
-    <h3>헬스, 나를 단련하는 시간</h3>
-
-    <p>
-        운동하는 즐거움을 좋아합니다.
-        키 180cm, 몸무게 71kg.
-        열심히 운동해도 살이 잘 붙지 않는 것이
-        요즘의 현실적인 고민입니다.
-        조금 더 건강하고 탄탄한 몸을 만들고 싶습니다.
-    </p>
-
-    <details>
-
-        <summary>개인 프로필 상세보기</summary>
-
-        <dl class="facts">
-
-            <div>
-                <dt>키</dt>
-                <dd>180cm</dd>
-            </div>
-
-            <div>
-                <dt>몸무게</dt>
-                <dd>71kg</dd>
-            </div>
-
-            <div>
-                <dt>취미</dt>
-                <dd>헬스</dd>
-            </div>
-
-            <div>
-                <dt>관심 목표</dt>
-                <dd>체중 증가</dd>
-            </div>
-
-        </dl>
-
-    </details>
-
-</article>
-
-<!-- 독서 -->
-
-<article class="card life-card">
-
-    <div class="life-icon">
-
-        <svg viewBox="0 0 48 48"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="2.2"
-             stroke-linejoin="round"
-             aria-hidden="true">
-
-            <path d="M24 12Q14 5 5 10v27q10-5 19 2 9-7 19-2V10q-9-5-19 2v27M10 17l9 2m-9 6 9 2m10-8 9-2m-9 10 9-2"/>
-
-        </svg>
-
-    </div>
-
-    <span class="tag">02 / READING</span>
-
-    <h3>책 한 권, 또 하나의 세계</h3>
-
-    <p>
-        책 읽는 것을 좋아합니다.
-        새로운 이야기와 생각을 만나고,
-        한 페이지씩 읽어 내려가는 시간 자체를 즐깁니다.
-        전공 공부를 벗어나 다른 시선을 만날 수 있다는 것도
-        독서의 매력입니다.
-    </p>
-
-</article>
-
-<!-- 웹툰 -->
-
-<article class="card life-card webtoon">
-
-    <div class="life-icon">
-
-        <svg viewBox="0 0 48 48"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="2.2"
-             stroke-linejoin="round"
-             aria-hidden="true">
-
-            <rect x="10" y="4" width="28" height="40" rx="5"/>
-
-            <path d="M15 10h18v12H15zM15 27h18v9H15zM21 40h6M18 17l4-4 4 5 4-3"/>
-
-        </svg>
-
-    </div>
-
-    <span class="tag">03 / WEBTOON · FAVORITE</span>
-
-    <h3>웹툰에는 누구보다 진심</h3>
-
-    <p>
-        웹툰은 정말 좋아하는 취미입니다.
-        매력적인 캐릭터와 흥미진진한 전개,
-        다음 화가 궁금해지는 이야기까지.
-        현실에서 잠시 벗어나 작품의 세계관에
-        푹 빠지는 즐거움을 좋아합니다.
-    </p>
-
-    <div class="life-quote">
-        “한 화만 더 보고 자야지.”
-    </div>
-
-</article>
-
-<!-- 연예인 -->
-
-<article class="card life-card">
-
-    <div class="life-icon">
-
-        <svg viewBox="0 0 48 48"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="2.2"
-             stroke-linejoin="round"
-             aria-hidden="true">
-
-            <path d="m24 5 5 13 14 1-11 9 4 14-12-8-12 8 4-14-11-9 14-1zM39 5v8m-4-4h8"/>
-
-        </svg>
-
-    </div>
-
-    <span class="tag">04 / FAN LIFE</span>
-
-    <h3>연예인을 좋아하는 즐거움</h3>
-
-    <p>
-        좋아하는 연예인들의 다양한 매력과 무대,
-        콘텐츠를 즐기는 것도 일상의 활력소입니다.
-        특히 아이돌에 관심이 많으며,
-        각자의 개성과 분위기를 감상하는 재미를 좋아합니다.
-    </p>
-
-</article>
-
-<!-- 수정 1. 반려견 소개 추가 -->
-
-<article class="card life-card">
-
-    <div class="life-icon">
-
-        <svg viewBox="0 0 48 48"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="2.2"
-             aria-hidden="true">
-
-            <ellipse cx="12" cy="16" rx="4" ry="6"/>
-            <ellipse cx="21" cy="10" rx="4" ry="6"/>
-            <ellipse cx="31" cy="12" rx="4" ry="6"/>
-            <ellipse cx="39" cy="20" rx="4" ry="6"/>
-
-            <path d="M12 34c0-5 8-14 12-14s13 9 13 14c0 10-9 5-13 5s-12 5-12-5Z"/>
-
-        </svg>
-
-    </div>
-
-    <span class="tag">05 / DOG LOVER</span>
-
-    <h3>반려견과 함께하는 소소한 행복</h3>
-
-    <p>
-        강아지를 키우고 있습니다.
-        반려견과 함께 보내는 평범한 순간들이
-        일상을 더욱 따뜻하게 만들어 줍니다.
-    </p>
-
-</article>
-
-<!-- 수정 2. 조용한 취미생활 추가 -->
-
-<article class="card life-card">
-
-    <div class="life-icon">
-
-        <svg viewBox="0 0 48 48"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="2.2"
-             stroke-linecap="round"
-             aria-hidden="true">
-
-            <circle cx="24" cy="24" r="17"/>
-            <path d="M24 13v12l8 5"/>
-
-        </svg>
-
-    </div>
-
-    <span class="tag">06 / QUIET LIFE</span>
-
-    <h3>활동적인 모습 뒤에 숨겨진 차분한 취향</h3>
-
-    <p>
-        헬스를 좋아하지만 의외로 조용한 취미생활을 즐깁니다.
-        편안한 공간에서 책을 읽거나 웹툰을 감상하며
-        나만의 시간을 보내는 것을 좋아합니다.
-    </p>
-
-</article>
-
-<!-- 수정 3. MBTI ISTP 추가 -->
-
-<article class="card life-card">
-
-    <div class="life-icon"
-         aria-hidden="true"
-         style="font-weight:850;font-size:16px">
-        ISTP
-    </div>
-
-    <span class="tag">07 / PERSONALITY</span>
-
-    <h3>ISTP — 나만의 속도와 방식으로</h3>
-
-    <p>
-        저의 MBTI는 ISTP입니다.
-        조용한 취미를 즐기고 관심 있는 분야에 집중하며,
-        나만의 속도로 일상을 채워가는 것을 좋아합니다.
-    </p>
-
-    <details>
-
-        <summary>성격 유형 상세보기</summary>
+        <h3>좋아하는 것에는 진심으로.</h3>
 
         <p>
-            Introversion · Sensing · Thinking · Perceiving
+            공부할 때는 진지하게,
+            좋아하는 것을 즐길 때는 누구보다 열정적으로.
+            운동으로 에너지를 채우고,
+            책과 웹툰 속 이야기로 일상을 풍성하게 만들며,
+            좋아하는 연예인들을 응원하는 것도
+            빼놓을 수 없는 즐거움입니다.
         </p>
 
-    </details>
-
-</article>
-
-</div>
-
-<!-- 이상형 리스트 -->
-
-<article class="taste-panel">
-
-    <div class="eyebrow">
-        MY PERSONAL TASTE / IDEAL TYPE
-    </div>
-
-    <h3>나만의 이상형 리스트</h3>
-
-    <p>
-        좋아하는 연예인들로 살펴보는 한수용의 개인적인 취향.
-    </p>
-
-    <div class="taste-names">
-
-        <div>
-            <small>01</small>
-            <strong>강해린</strong>
-        </div>
-
-        <div>
-            <small>02</small>
-            <strong>영서</strong>
-        </div>
-
-        <div>
-            <small>03</small>
-            <strong>유나</strong>
-        </div>
-
-        <div>
-            <small>04</small>
-            <strong>백지헌</strong>
-        </div>
-
-        <div>
-            <small>05</small>
-            <strong>이채영</strong>
+        <div class="life-chips">
+            <span>FITNESS</span>
+            <span>BOOKS</span>
+            <span>WEBTOON</span>
+            <span>K-POP &amp; CELEBRITIES</span>
         </div>
 
     </div>
 
-    <details>
+    <div class="cards life-grid">
 
-        <summary>이상형 상세보기</summary>
+        <article class="card life-card">
+
+            <div class="life-icon">
+
+                <svg viewBox="0 0 48 48"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2.5"
+                     stroke-linecap="round"
+                     aria-hidden="true">
+
+                    <path d="M15 24h18M9 15v18m6-21v24m18-24v24m6-21v18M5 20v8m38-8v8"/>
+
+                </svg>
+
+            </div>
+
+            <span class="tag">01 / FITNESS</span>
+
+            <h3>헬스, 나를 단련하는 시간</h3>
+
+            <p>
+                운동하는 즐거움을 좋아합니다.
+                키 180cm, 몸무게 71kg.
+                열심히 운동해도 살이 잘 붙지 않는 것이
+                요즘의 현실적인 고민입니다.
+                조금 더 건강하고 탄탄한 몸을 만들고 싶습니다.
+            </p>
+
+            <details>
+
+                <summary>개인 프로필 상세보기</summary>
+
+                <dl class="facts">
+
+                    <div>
+                        <dt>키</dt>
+                        <dd>180cm</dd>
+                    </div>
+
+                    <div>
+                        <dt>몸무게</dt>
+                        <dd>71kg</dd>
+                    </div>
+
+                    <div>
+                        <dt>취미</dt>
+                        <dd>헬스</dd>
+                    </div>
+
+                    <div>
+                        <dt>관심 목표</dt>
+                        <dd>체중 증가</dd>
+                    </div>
+
+                </dl>
+
+            </details>
+
+        </article>
+
+        <article class="card life-card">
+
+            <div class="life-icon">
+
+                <svg viewBox="0 0 48 48"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2.2"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M24 12Q14 5 5 10v27q10-5 19 2 9-7 19-2V10q-9-5-19 2v27M10 17l9 2m-9 6 9 2m10-8 9-2m-9 10 9-2"/>
+
+                </svg>
+
+            </div>
+
+            <span class="tag">02 / READING</span>
+
+            <h3>책 한 권, 또 하나의 세계</h3>
+
+            <p>
+                책 읽는 것을 좋아합니다.
+                새로운 이야기와 생각을 만나고,
+                한 페이지씩 읽어 내려가는 시간 자체를
+                즐깁니다. 전공 공부를 벗어나
+                다른 시선을 만날 수 있다는 것도
+                독서의 매력입니다.
+            </p>
+
+        </article>
+
+        <article class="card life-card webtoon">
+
+            <div class="life-icon">
+
+                <svg viewBox="0 0 48 48"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2.2"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <rect x="10" y="4"
+                          width="28" height="40"
+                          rx="5"/>
+
+                    <path d="M15 10h18v12H15zM15 27h18v9H15zM21 40h6M18 17l4-4 4 5 4-3"/>
+
+                </svg>
+
+            </div>
+
+            <span class="tag">
+                03 / WEBTOON · FAVORITE
+            </span>
+
+            <h3>웹툰에는 누구보다 진심</h3>
+
+            <p>
+                웹툰은 정말 좋아하는 취미입니다.
+                매력적인 캐릭터와 흥미진진한 전개,
+                다음 화가 궁금해지는 이야기까지.
+                현실에서 잠시 벗어나 작품의 세계관에
+                푹 빠지는 즐거움을 좋아합니다.
+            </p>
+
+            <div class="life-quote">
+                “한 화만 더 보고 자야지.”
+            </div>
+
+        </article>
+
+        <article class="card life-card">
+
+            <div class="life-icon">
+
+                <svg viewBox="0 0 48 48"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2.2"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="m24 5 5 13 14 1-11 9 4 14-12-8-12 8 4-14-11-9 14-1zM39 5v8m-4-4h8"/>
+
+                </svg>
+
+            </div>
+
+            <span class="tag">04 / FAN LIFE</span>
+
+            <h3>연예인을 좋아하는 즐거움</h3>
+
+            <p>
+                좋아하는 연예인들의 다양한 매력과 무대,
+                콘텐츠를 즐기는 것도 일상의 활력소입니다.
+                특히 아이돌에 관심이 많으며,
+                각자의 개성과 분위기를 감상하는
+                재미를 좋아합니다.
+            </p>
+
+        </article>
+
+    </div>
+
+    <article class="taste-panel">
+
+        <div class="eyebrow">
+            MY PERSONAL TASTE / IDEAL TYPE
+        </div>
+
+        <h3>나만의 이상형 리스트</h3>
 
         <p>
-            강해린, 영서, 유나, 백지헌, 이채영 —
-            개인적으로 좋아하는 연예인이자
-            이상형으로 꼽는 다섯 명입니다.
+            좋아하는 연예인들로 살펴보는
+            한수용의 개인적인 취향.
         </p>
 
-    </details>
+        <div class="taste-names">
 
-</article>
+            <div>
+                <small>01</small>
+                <strong>강해린</strong>
+            </div>
+
+            <div>
+                <small>02</small>
+                <strong>영서</strong>
+            </div>
+
+            <div>
+                <small>03</small>
+                <strong>유나</strong>
+            </div>
+
+            <div>
+                <small>04</small>
+                <strong>백지헌</strong>
+            </div>
+
+            <div>
+                <small>05</small>
+                <strong>이채영</strong>
+            </div>
+
+        </div>
+
+        <details>
+
+            <summary>이상형 상세보기</summary>
+
+            <p>
+                강해린, 영서, 유나, 백지헌, 이채영 —
+                개인적으로 좋아하는 연예인이자
+                이상형으로 꼽는 다섯 명입니다.
+            </p>
+
+        </details>
+
+    </article>
 
 </section>
 
-<!-- 연락처 -->
+<!-- 05 연락하기 -->
 
 <section class="contact" id="contact">
 
-<div>
+    <div>
 
-    <div class="eyebrow">04 / Get in touch</div>
+        <div class="eyebrow">05 / Get in touch</div>
 
-    <h2>연락하기</h2>
+        <h2>연락하기</h2>
 
-    <p>
-        학업, 진로 및 교류에 관한 연락을 환영합니다.
-    </p>
+        <p>
+            학업, 진로 및 교류에 관한 연락을 환영합니다.
+        </p>
 
-    <a href="mailto:gkstndyd12345@naver.com">
-        gkstndyd12345@naver.com
-    </a>
+        <a href="mailto:gkstndyd12345@naver.com">
+            gkstndyd12345@naver.com
+        </a>
 
-</div>
+    </div>
 
-<div class="actions" style="margin:0">
+    <div class="actions" style="margin:0">
 
-    <a class="btn" href="mailto:gkstndyd12345@naver.com">
-        이메일 보내기 ↗
-    </a>
+        <a class="btn"
+           href="mailto:gkstndyd12345@naver.com">
+            이메일 보내기 ↗
+        </a>
 
-    <button class="btn" id="copyEmail">
-        주소 복사
-    </button>
+        <button class="btn" id="copyEmail">
+            주소 복사
+        </button>
 
-    <span id="copyStatus" role="status"></span>
+        <span id="copyStatus" role="status"></span>
 
-</div>
+    </div>
 
 </section>
 
 </main>
 
 <footer>
+
     <div class="wrap">
         © 2026 한수용 · Personal Portfolio
     </div>
+
 </footer>
 
 <script>
 
-/* 모바일 메뉴 및 키보드 접근성 */
+/* 모바일 메뉴 */
 
 const menu = document.getElementById('menuToggle');
 const links = document.getElementById('navLinks');
@@ -1381,123 +1310,110 @@ function closeMenu(){
 }
 
 menu.addEventListener('click',()=>{
-
     const open = links.classList.toggle('open');
-
     menu.setAttribute('aria-expanded',String(open));
-
 });
 
 links.addEventListener('click',e=>{
-
-    const link = e.target.closest('a');
-
-    if(!link)return;
-
-    const wasOpen = links.classList.contains('open');
-
-    closeMenu();
-
-    if(wasOpen && e.detail===0){
-
-        const target =
-            document.getElementById(link.hash.slice(1));
-
-        if(target){
-
-            target.setAttribute('tabindex','-1');
-
-            target.focus({preventScroll:true});
-
-        }
+    if(e.target.closest('a')){
+        closeMenu();
     }
 });
 
 document.addEventListener('keydown',e=>{
-
-    if(e.key==='Escape' && links.classList.contains('open')){
-
+    if(e.key === 'Escape'){
         closeMenu();
-
-        menu.focus();
-
     }
-
 });
 
 matchMedia('(max-width:760px)')
     .addEventListener('change',closeMenu);
 
 
-/* 이메일 주소 복사 */
+/* 이메일 복사 */
 
 document.getElementById('copyEmail')
     .addEventListener('click',async()=>{
 
-    const status = document.getElementById('copyStatus');
+        const status = document.getElementById('copyStatus');
 
-    try{
+        try{
 
-        await navigator.clipboard.writeText(
-            'gkstndyd12345@naver.com'
-        );
+            await navigator.clipboard.writeText(
+                'gkstndyd12345@naver.com'
+            );
 
-        status.textContent='복사 완료';
+            status.textContent = '복사 완료';
 
-    }catch{
+        }catch{
 
-        status.textContent=
-            '복사 권한이 없어 이메일 주소를 직접 선택해 주세요.';
+            status.textContent =
+                '복사 권한이 없어 이메일 주소를 직접 선택해 주세요.';
 
-    }
-});
+        }
+
+    });
 
 
 /* 작업실 애니메이션 */
 
 const scene = document.getElementById('sceneMotion');
 const frame = scene.closest('.scene-frame');
+
 const toggle = document.getElementById('motionToggle');
 const status = document.getElementById('motionStatus');
 
-const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-const mouse = matchMedia('(hover: hover) and (pointer: fine)');
+const reduced = matchMedia(
+    '(prefers-reduced-motion: reduce)'
+);
 
-let paused=false;
-let raf=null;
-let last=null;
-let elapsed=0;
-let tx=0;
-let ty=0;
-let x=0;
-let y=0;
-let scrollY=0;
+const mouse = matchMedia(
+    '(hover: hover) and (pointer: fine)'
+);
 
-const clamp=(n,min,max)=>
+let paused = false;
+let raf = null;
+let last = null;
+let elapsed = 0;
+
+let tx = 0;
+let ty = 0;
+let x = 0;
+let y = 0;
+let scrollY = 0;
+
+const clamp = (n,min,max) =>
     Math.min(max,Math.max(min,n));
 
+
 function resetPointer(){
-
-    tx=0;
-    ty=0;
-
+    tx = 0;
+    ty = 0;
 }
+
 
 frame.addEventListener('pointermove',e=>{
 
-    if(!mouse.matches || e.pointerType!=='mouse')return;
+    if(!mouse.matches || e.pointerType !== 'mouse'){
+        return;
+    }
 
     const r = frame.getBoundingClientRect();
 
-    tx=clamp(
-        (e.clientX-r.left)/r.width*2-1,-1,1
+    tx = clamp(
+        (e.clientX-r.left)/r.width*2-1,
+        -1,
+        1
     );
 
-    ty=clamp(
-        (e.clientY-r.top)/r.height*2-1,-1,1
+    ty = clamp(
+        (e.clientY-r.top)/r.height*2-1,
+        -1,
+        1
     );
 
 },{passive:true});
+
 
 frame.addEventListener(
     'pointerleave',
@@ -1509,97 +1425,106 @@ mouse.addEventListener(
     resetPointer
 );
 
+
 function draw(now){
 
-    raf=null;
+    raf = null;
 
-    if(paused || reduced.matches || document.hidden)return;
+    if(paused || reduced.matches || document.hidden){
+        return;
+    }
 
-    const dt = last===null
+    const dt =
+        last === null
         ? 0
         : Math.min(now-last,50);
 
-    last=now;
+    last = now;
+    elapsed += dt;
 
-    elapsed+=dt;
+    const ease = 1-Math.exp(-dt/160);
 
-    const ease=1-Math.exp(-dt/160);
+    x += (tx-x)*ease;
+    y += (ty-y)*ease;
 
-    x+=(tx-x)*ease;
-
-    y+=(ty-y)*ease;
-
-    scrollY+=(
+    scrollY += (
         clamp(window.scrollY*.05,0,15)-scrollY
     )*ease;
 
     const floating =
         5*Math.sin(elapsed*Math.PI*2/10000);
 
-    scene.style.transform=
-        `translate3d(
+    scene.style.transform = `
+        translate3d(
             ${mouse.matches?x*7:0}px,
             ${floating-scrollY+(mouse.matches?y*5:0)}px,
             0
         )
         rotateX(${mouse.matches?-y*5:0}deg)
-        rotateY(${mouse.matches?x*5:0}deg)`;
+        rotateY(${mouse.matches?x*5:0}deg)
+    `;
 
-    raf=requestAnimationFrame(draw);
+    raf = requestAnimationFrame(draw);
 
 }
 
+
 function sync(){
 
-    if(raf!==null){
+    if(raf !== null){
 
         cancelAnimationFrame(raf);
-
-        raf=null;
+        raf = null;
 
     }
 
-    last=null;
+    last = null;
 
-    const off=paused||reduced.matches;
+    const off = paused || reduced.matches;
 
-    toggle.disabled=reduced.matches;
+    toggle.disabled = reduced.matches;
 
     toggle.setAttribute(
         'aria-pressed',
         String(off)
     );
 
-    toggle.textContent=
-        off?'움직임 재개':'움직임 멈춤';
+    toggle.textContent =
+        off
+        ? '움직임 재개'
+        : '움직임 멈춤';
 
-    status.textContent=
+    status.textContent =
         reduced.matches
-        ?'시스템 모션 감소 설정 적용'
-        :paused
-        ?'모션 정지'
-        :document.hidden
-        ?'탭 비활성화'
-        :'모션 사용 중';
+        ? '시스템 모션 감소 설정 적용'
+        : paused
+        ? '모션 정지'
+        : document.hidden
+        ? '탭 비활성화'
+        : '모션 사용 중';
 
     if(off){
 
-        scene.style.transform='none';
+        scene.style.transform = 'none';
 
         resetPointer();
 
-        x=y=scrollY=0;
+        x = 0;
+        y = 0;
+        scrollY = 0;
 
     }else if(!document.hidden){
 
-        raf=requestAnimationFrame(draw);
+        raf = requestAnimationFrame(draw);
 
     }
+
 }
+
 
 toggle.addEventListener('click',()=>{
 
-    paused=!paused;
+    paused = !paused;
 
     sync();
 
@@ -1618,29 +1543,3 @@ sync();
 
 </body>
 </html>
-<section class="section" id="projects">
-    <div class="eyebrow">PROJECT EXPERIENCE</div>
-    <h2>프로젝트 경험 및 활동</h2>
-
-    <div class="cards">
-        <article class="card">
-            <span class="tag">TEAM PROJECT</span>
-            <h3>발표 자료 기획 및 콘텐츠 시각화</h3>
-            <p>
-                대학 팀 프로젝트에서 발표 자료 제작을 담당하였습니다.
-                팀원들의 조사 내용을 체계적으로 정리하고,
-                핵심 메시지가 효과적으로 전달될 수 있도록
-                슬라이드 구성 및 디자인을 설계하였습니다.
-            </p>
-            <details>
-                <summary>상세보기</summary>
-                <p>
-                    · 발표 자료 기획 및 제작<br>
-                    · 핵심 정보 정리 및 시각화<br>
-                    · 슬라이드 디자인 및 구성 최적화<br>
-                    · 팀 프로젝트 협업 및 커뮤니케이션
-                </p>
-            </details>
-        </article>
-    </div>
-</section>
